@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="google-site-verification" content="ZdSwyt-MBmmy2qhVvOpB1bgImngICTe97safy9jBQvY" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jenny Mod Minecraft 1.12.2 – Guide & Information</title>
+
+<meta name="description" content="Explore Jenny Mod Minecraft information, game compatibility, installation guidance, customization features, and helpful Minecraft resources.">
+
+<meta name="theme-color" content="#071f4b">
+
+<!-- MINECRAFT STYLE FAVICON -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23071f4b'/%3E%3Cpath d='M50 12 86 32 50 53 14 32Z' fill='%23e83e9b'/%3E%3Cpath d='M14 32 50 53 50 91 14 70Z' fill='%239b55e9'/%3E%3Cpath d='M86 32 50 53 50 91 86 70Z' fill='%23159de0'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+    --navy:#071f4b;
+    --purple:#a855f7;
+    --pink:#e83e9b;
+    --blue:#159de0;
+    --text:#25213a;
+    --muted:#6b7280;
+    --light:#f8f5fd;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+    scroll-padding-top:100px;
+}
+
+body {
+    font-family:'Inter',sans-serif;
+    color:var(--text);
+    line-height:1.7;
+}
+
+a {
+    text-decoration:none;
+    color:inherit;
+}
+
+.container {
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section {
+    padding:75px 0;
+}
+
+/* HEADER */
+
+header {
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:linear-gradient(110deg,#061c40,#142d78);
+    border-top:3px solid var(--pink);
+    box-shadow:0 3px 15px rgba(0,0,0,.15);
+}
+
+.navbar {
+    min-height:100px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:white;
+    font-size:19px;
+    font-weight:900;
+    line-height:1.25;
+}
+
+.logo span {
+    color:#d7a7ff;
+}
+
+.logo-icon {
+    width:55px;
+    height:55px;
+    border-radius:12px;
+    display:grid;
+    place-items:center;
+    background:linear-gradient(135deg,var(--pink),var(--purple));
+    font-size:25px;
+}
+
+.nav-links {
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav-links a {
+    color:white;
+    font-size:14px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color:#d59cff;
+}
+
+.menu-toggle {
+    display:none;
+    color:white;
+    font-size:25px;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+    padding:65px 0 85px;
+    color:white;
+    background:
+    linear-gradient(110deg,rgba(22,5,49,.92),rgba(38,13,75,.80),rgba(8,26,70,.87)),
+    url('https://images.unsplash.com/photo-1607513746994-51f730a44832?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat;
+}
+
+.hero-grid {
+    display:grid;
+    grid-template-columns:1.5fr .8fr;
+    align-items:center;
+    gap:40px;
+}
+
+.hero-main {
+    background:rgba(37,8,69,.85);
+    border:1px solid rgba(192,132,252,.4);
+    border-radius:25px;
+    padding:38px;
+    backdrop-filter:blur(12px);
+}
+
+.hero-label {
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    background:rgba(168,85,247,.25);
+    border:1px solid rgba(216,180,254,.4);
+    color:#e9d5ff;
+    border-radius:50px;
+    padding:8px 15px;
+    font-size:13px;
+    font-weight:700;
+    margin-bottom:22px;
+}
+
+.hero h1 {
+    font-size:clamp(36px,5vw,57px);
+    line-height:1.15;
+    letter-spacing:-2px;
+    margin-bottom:22px;
+}
+
+.gradient-text {
+    background:linear-gradient(90deg,#ed3d9b,#b57aff,#fff);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+}
+
+.hero-main p {
+    color:#e4d7f4;
+    font-size:15px;
+    margin-bottom:25px;
+}
+
+.hero-points {
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+    color:#e9d5ff;
+    font-size:13px;
+    font-weight:600;
+}
+
+.hero-points i {
+    color:#c084fc;
+    margin-right:5px;
+}
+
+.hero-info {
+    background:rgba(54,12,100,.88);
+    border:1px solid rgba(192,132,252,.45);
+    border-radius:22px;
+    padding:25px;
+    backdrop-filter:blur(12px);
+}
+
+.info-row {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    padding:14px 0;
+    border-bottom:1px solid rgba(255,255,255,.12);
+    font-size:13px;
+}
+
+.info-row:last-child {
+    border:none;
+}
+
+.info-row span {
+    color:#d7c6ec;
+}
+
+.info-row strong {
+    color:white;
+    text-align:right;
+}
+
+.info-row i {
+    color:#d879ff;
+    margin-right:7px;
+}
+
+.hero-buttons {
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:28px;
+}
+
+.btn {
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    padding:14px 25px;
+    border-radius:40px;
+    font-size:14px;
+    font-weight:800;
+    transition:.3s;
+    color:white;
+}
+
+.btn-primary {
+    background:linear-gradient(100deg,#ed3594,#168fe0);
+}
+
+.btn-secondary {
+    background:linear-gradient(100deg,#168fe0,#9b64ed);
+}
+
+.btn:hover {
+    transform:translateY(-4px);
+}
+
+/* HEADINGS */
+
+.section-heading {
+    text-align:center;
+    max-width:750px;
+    margin:0 auto 42px;
+}
+
+.section-heading small {
+    color:#a34ce3;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.section-heading h2 {
+    color:var(--navy);
+    font-size:35px;
+    margin:10px 0;
+    line-height:1.3;
+}
+
+.section-heading p {
+    color:var(--muted);
+    font-size:15px;
+}
+
+/* INTRODUCTION */
+
+.intro-section {
+    background:linear-gradient(120deg,#f8f3fc,#fff);
+}
+
+.intro-content {
+    display:grid;
+    grid-template-columns:1.3fr .9fr;
+    align-items:center;
+    gap:55px;
+}
+
+.intro-text small {
+    color:#a34ce3;
+    font-weight:800;
+    letter-spacing:2px;
+    font-size:12px;
+}
+
+.intro-text h2 {
+    color:var(--navy);
+    font-size:34px;
+    line-height:1.3;
+    margin:14px 0 20px;
+}
+
+.intro-text p {
+    color:var(--muted);
+    font-size:14px;
+    line-height:1.9;
+    margin-bottom:15px;
+}
+
+.intro-highlights {
+    display:flex;
+    flex-direction:column;
+    gap:17px;
+}
+
+.intro-item {
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding:21px;
+    background:white;
+    border:1px solid #eee5fa;
+    border-radius:16px;
+    box-shadow:0 7px 22px rgba(50,20,90,.05);
+}
+
+.intro-item i {
+    min-width:50px;
+    height:50px;
+    display:grid;
+    place-items:center;
+    border-radius:13px;
+    color:white;
+    font-size:21px;
+    background:linear-gradient(135deg,#e83e9b,#9955e9);
+}
+
+.intro-item h3 {
+    color:var(--navy);
+    font-size:16px;
+}
+
+.intro-item p {
+    color:#777;
+    font-size:12px;
+    margin:0;
+}
+
+/* FEATURES */
+
+.features-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:23px;
+}
+
+.feature-card {
+    padding:29px;
+    border-radius:22px;
+    border:1px solid #eee5fa;
+    background:white;
+    box-shadow:0 8px 28px rgba(50,20,90,.06);
+    transition:.3s;
+}
+
+.feature-card:hover {
+    transform:translateY(-6px);
+    border-color:#c084fc;
+}
+
+.feature-icon {
+    width:84px;
+    height:84px;
+    border-radius:20px;
+    display:grid;
+    place-items:center;
+    color:white;
+    font-size:30px;
+    background:linear-gradient(135deg,#e83e9b,#9955e9);
+    margin-bottom:22px;
+}
+
+.feature-card h3 {
+    color:var(--navy);
+    font-size:19px;
+    margin-bottom:10px;
+}
+
+.feature-card p {
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* ABOUT */
+
+.about {
+    background:#f8f5fd;
+}
+
+.about-grid {
+    display:grid;
+    grid-template-columns:1fr 1.1fr;
+    align-items:center;
+    gap:50px;
+}
+
+.about-image {
+    min-height:350px;
+    border-radius:24px;
+    background:
+    linear-gradient(140deg,rgba(41,10,75,.4),rgba(10,33,83,.75)),
+    url('https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?auto=format&fit=crop&w=1000&q=85') center/cover;
+    display:grid;
+    place-items:center;
+}
+
+.about-image i {
+    color:white;
+    font-size:85px;
+}
+
+.about-content small {
+    color:#a34ce3;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+.about-content h2 {
+    font-size:34px;
+    color:var(--navy);
+    line-height:1.3;
+    margin:12px 0 18px;
+}
+
+.about-content p {
+    color:var(--muted);
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.check {
+    display:flex;
+    gap:12px;
+    align-items:center;
+    margin:11px 0;
+    font-size:14px;
+    font-weight:600;
+}
+
+.check i {
+    color:#a34ce3;
+}
+
+/* GUIDES */
+
+.guide-section {
+    background:#f8f5fd;
+}
+
+.guide-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.guide-card {
+    background:white;
+    border:1px solid #eee5fa;
+    padding:28px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(50,20,90,.05);
+}
+
+.guide-number {
+    font-size:34px;
+    font-weight:900;
+    color:#d8b4fe;
+    margin-bottom:10px;
+}
+
+.guide-card h3 {
+    color:var(--navy);
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.guide-card p {
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* INSTALLATION */
+
+.install-grid {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+.install-card {
+    display:flex;
+    align-items:flex-start;
+    gap:18px;
+    padding:25px;
+    border-radius:16px;
+    border:1px solid #eee5fa;
+    background:white;
+}
+
+.install-card i {
+    font-size:25px;
+    color:#a34ce3;
+}
+
+.install-card h3 {
+    color:var(--navy);
+    font-size:17px;
+    margin-bottom:7px;
+}
+
+.install-card p {
+    color:var(--muted);
+    font-size:13px;
+}
+
+/* FAQ */
+
+.faq-section {
+    background:#f8f5fd;
+}
+
+.faq-list {
+    max-width:850px;
+    margin:auto;
+}
+
+.faq-item {
+    background:white;
+    border:1px solid #eee5fa;
+    padding:22px;
+    border-radius:13px;
+    margin-bottom:14px;
+}
+
+.faq-item h3 {
+    color:var(--navy);
+    font-size:16px;
+    margin-bottom:8px;
+}
+
+.faq-item p {
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* GOOGLE MAP */
+
+.map-section {
+    background:white;
+}
+
+.map-heading-icon {
+    width:65px;
+    height:65px;
+    margin:0 auto 15px;
+    border-radius:18px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#e83e9b,#9955e9);
+    color:white;
+    font-size:27px;
+}
+
+.map-box {
+    max-width:1000px;
+    margin:auto;
+    padding:12px;
+    background:white;
+    border:1px solid #eee5fa;
+    border-radius:20px;
+    box-shadow:0 10px 35px rgba(40,15,80,.09);
+}
+
+.map-responsive {
+    width:100%;
+    aspect-ratio:16/9;
+    overflow:hidden;
+    border-radius:13px;
+    background:#f1eafa;
+}
+
+.map-responsive iframe {
+    width:100%;
+    height:100%;
+    border:0;
+    display:block;
+}
+
+.map-caption {
+    text-align:center;
+    padding:17px 10px 8px;
+    color:var(--muted);
+    font-size:13px;
+}
+
+/* SAFETY */
+
+.safety {
+    background:linear-gradient(110deg,#28104f,#152e76);
+    padding:42px;
+    border-radius:23px;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:25px;
+}
+
+.safety h2 {
+    font-size:27px;
+    margin-bottom:10px;
+}
+
+.safety p {
+    color:#e1d8f0;
+    max-width:680px;
+    font-size:14px;
+}
+
+/* FOOTER */
+
+footer {
+    background:linear-gradient(110deg,#061b3e,#112b6b);
+    color:white;
+    padding:55px 0 20px;
+}
+
+.footer-grid {
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr 1fr;
+    gap:30px;
+    margin-bottom:40px;
+}
+
+.footer-about p {
+    color:#c6d0e5;
+    font-size:13px;
+    margin-top:16px;
+    max-width:310px;
+}
+
+.footer-column h4 {
+    font-size:15px;
+    margin-bottom:17px;
+}
+
+.footer-column a {
+    display:block;
+    color:#c6d0e5;
+    font-size:13px;
+    margin:10px 0;
+}
+
+.footer-column a:hover {
+    color:#d8a2ff;
+}
+
+.social-links {
+    display:flex;
+    gap:10px;
+    margin-top:18px;
+}
+
+.social-links a {
+    width:37px;
+    height:37px;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    background:rgba(255,255,255,.12);
+}
+
+.footer-bottom {
+    border-top:1px solid rgba(255,255,255,.15);
+    padding-top:20px;
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    color:#b5c3dd;
+    font-size:12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+    .hero-grid,
+    .about-grid,
+    .intro-content {
+        grid-template-columns:1fr;
+    }
+
+    .features-grid,
+    .guide-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:700px) {
+    .navbar {
+        min-height:78px;
+    }
+
+    .menu-toggle {
+        display:block;
+    }
+
+    .nav-links {
+        display:none;
+        position:absolute;
+        top:78px;
+        left:0;
+        right:0;
+        padding:25px 5%;
+        background:#0a2355;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:18px;
+    }
+
+    .nav-links.active {
+        display:flex;
+    }
+
+    .hero {
+        padding:40px 0 65px;
+    }
+
+    .hero-main {
+        padding:26px;
+    }
+
+    .hero h1 {
+        font-size:37px;
+    }
+
+    .features-grid,
+    .guide-grid,
+    .install-grid {
+        grid-template-columns:1fr;
+    }
+
+    .safety {
+        flex-direction:column;
+        align-items:flex-start;
+        padding:28px;
+    }
+
+    .map-responsive {
+        aspect-ratio:1/1;
+    }
+}
+
+@media(max-width:500px) {
+    section {
+        padding:55px 0;
+    }
+
+    .footer-grid {
+        grid-template-columns:1fr;
+    }
+
+    .hero-buttons {
+        flex-direction:column;
+    }
+
+    .btn {
+        width:100%;
+    }
+
+    .section-heading h2,
+    .about-content h2,
+    .intro-text h2 {
+        font-size:28px;
+    }
+
+    .footer-bottom {
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<div class="container navbar">
+
+<a href="#home" class="logo">
+    <div class="logo-icon">
+        <i class="fa-solid fa-cubes-stacked"></i>
+    </div>
+    <div>
+        Jenny <span>MOD</span><br>
+        Minecraft
+    </div>
+</a>
+
+<nav class="nav-links" id="navLinks">
+    <a href="#home">Download</a>
+    <a href="#installation" class="active">Installation</a>
+    <a href="#features">Characters</a>
+    <a href="#faq">Troubleshooting</a>
+    <a href="#guide">Blog</a>
+    <a href="#safety">Contact us</a>
+</nav>
+
+<div class="menu-toggle" id="menuToggle">
+    <i class="fa-solid fa-bars"></i>
+</div>
+
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container">
+
+<div class="hero-grid">
+
+<div>
+
+<div class="hero-main">
+
+<h1>
+    <span class="gradient-text">Jenny Mod</span>
+    Minecraft 1.12.2 Download (Java & Bedrock)
+</h1>
+
+<p>
+    Jenny Mod Minecraft is an unofficial fan-made modification
+    discussed by <a href="https://downloadjennymod.org/" style="color:#c084fc !important; -webkit-text-fill-color:#c084fc; text-decoration:none; font-weight:600;">https://downloadjennymod.org/</a>  the Minecraft community. Learn about its
+    version compatibility, supported editions, installation
+    requirements, and important safety considerations.
+    Explore helpful information before making changes
+    to your game.
+</p>
+
+<div class="hero-points">
+    <span><i class="fa-solid fa-shield-halved"></i> Safety Checklist</span>
+    <span><i class="fa-solid fa-gears"></i> Installation Guide</span>
+    <span><i class="fa-solid fa-mobile-screen"></i> Game Compatibility</span>
+</div>
+
+</div>
+
+<div class="hero-buttons">
+    <a href="#features" class="btn btn-primary">
+        Explore Information
+        <i class="fa-solid fa-arrow-down"></i>
+    </a>
+
+    <a href="#installation" class="btn btn-secondary">
+        How to Install
+        <i class="fa-solid fa-arrow-down"></i>
+    </a>
+</div>
+
+</div>
+
+<div class="hero-info">
+
+<div class="info-row">
+    <span><i class="fa-solid fa-user"></i> Name:</span>
+    <strong>Jenny Mod for Minecraft</strong>
+</div>
+
+<div class="info-row">
+    <span><i class="fa-solid fa-code-branch"></i> Version:</span>
+    <strong>1.12.2</strong>
+</div>
+
+<div class="info-row">
+    <span><i class="fa-solid fa-mobile-screen"></i> Available for:</span>
+    <strong>Edition Dependent</strong>
+</div>
+
+<div class="info-row">
+    <span><i class="fa-solid fa-cube"></i> Mod Loader:</span>
+    <strong>Forge (Java)</strong>
+</div>
+
+<div class="info-row">
+    <span><i class="fa-solid fa-calendar"></i> Information:</span>
+    <strong>Version Guide</strong>
+</div>
+
+<div class="info-row">
+    <span><i class="fa-solid fa-link"></i> Website:</span>
+    <strong>DownloadJennyMod.org</strong>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- INTRODUCTION -->
+
+<section class="intro-section">
+<div class="container">
+
+<div class="intro-content">
+
+<div class="intro-text">
+
+
+
+<h2>Explore Jenny Mod Minecraft Information</h2>
+
+<p>
+    Minecraft is known for its flexible gameplay, creative
+    building opportunities, and active modification community.
+    Players can explore different ways to customize their
+    gaming experience through community-created content.
+</p>
+
+<p>
+    Jenny Mod is a fan-made Minecraft modification that
+    has attracted attention among players interested in
+    exploring additional character-related content.
+    Before using any modification, it is important to
+    understand its supported game version and requirements.
+</p>
+
+<p>
+    The Java edition and Bedrock edition use different
+    technical systems. A file designed for one edition
+    should not automatically be assumed to work with
+    another. Checking the relevant documentation helps
+    users understand compatibility and avoid common issues.
+</p>
+
+<p>
+    This website provides general information about
+    Minecraft modding, version requirements, installation
+    considerations, and responsible software practices.
+</p>
+
+</div>
+
+<div class="intro-highlights">
+
+<div class="intro-item">
+    <i class="fa-solid fa-cubes"></i>
+    <div>
+        <h3>Game Information</h3>
+        <p>Understand Minecraft editions and versions.</p>
+    </div>
+</div>
+
+<div class="intro-item">
+    <i class="fa-solid fa-palette"></i>
+    <div>
+        <h3>Customization</h3>
+        <p>Explore community-created game additions.</p>
+    </div>
+</div>
+
+<div class="intro-item">
+    <i class="fa-solid fa-shield-halved"></i>
+    <div>
+        <h3>Safety Information</h3>
+        <p>Review files and compatibility requirements.</p>
+    </div>
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- FEATURES -->
+
+<section id="features">
+<div class="container">
+
+<div class="section-heading">
+    <small>Explore Possibilities</small>
+    <h2>Discover Minecraft Features</h2>
+    <p>
+        Learn about creative building, visual customization,
+        gameplay options, and community-created modifications.
+    </p>
+</div>
+
+<div class="features-grid">
+
+<div class="feature-card">
+    <div class="feature-icon">
+        <i class="fa-solid fa-hammer"></i>
+    </div>
+    <h3>Creative Building</h3>
+    <p>
+        Explore construction ideas and design unique houses,
+        structures, and environments in Minecraft.
+    </p>
+</div>
+
+<div class="feature-card">
+    <div class="feature-icon">
+        <i class="fa-solid fa-palette"></i>
+    </div>
+    <h3>Visual Customization</h3>
+    <p>
+        Understand how compatible textures and visual
+        additions can change the appearance of a game world.
+    </p>
+</div>
+
+<div class="feature-card">
+    <div class="feature-icon">
+        <i class="fa-solid fa-compass"></i>
+    </div>
+    <h3>World Exploration</h3>
+    <p>
+        Discover environments, landscapes, and different
+        opportunities for exploring virtual worlds.
+    </p>
+</div>
+
+<div class="feature-card">
+    <div class="feature-icon">
+        <i class="fa-solid fa-puzzle-piece"></i>
+    </div>
+    <h3>Modding Information</h3>
+    <p>
+        Learn how community-created modifications can
+        introduce additional customization options.
+    </p>
+</div>
+
+<div class="feature-card">
+    <div class="feature-icon">
+        <i class="fa-solid fa-gamepad"></i>
+    </div>
+    <h3>Gameplay Variety</h3>
+    <p>
+        Explore survival and creative gameplay styles
+        and discover different ways to enjoy Minecraft.
+    </p>
+</div>
+
+<div class="feature-card">
+    <div class="feature-icon">
+        <i class="fa-solid fa-gears"></i>
+    </div>
+    <h3>Game Settings</h3>
+    <p>
+        Understand settings, compatibility requirements,
+        and options for organizing your gaming experience.
+    </p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+<div class="container about-grid">
+
+<div class="about-image">
+    <i class="fa-solid fa-cubes-stacked"></i>
+</div>
+
+<div class="about-content">
+
+<small>ABOUT JENNY MOD</small>
+
+<h2>Understanding Minecraft Modifications</h2>
+
+<p>
+    Community-created Minecraft modifications can introduce
+    additional content and customization options. Each
+    modification has its own technical requirements and
+    supported game versions.
+</p>
+
+<p>
+    Jenny Mod is an unofficial fan-made project. It is
+    important to distinguish community modifications from
+    official Minecraft features and to check the source
+    and documentation of any third-party files.
+</p>
+
+<div class="check">
+    <i class="fa-solid fa-circle-check"></i>
+    Check supported game versions
+</div>
+
+<div class="check">
+    <i class="fa-solid fa-circle-check"></i>
+    Review technical requirements
+</div>
+
+<div class="check">
+    <i class="fa-solid fa-circle-check"></i>
+    Keep backups of saved game worlds
+</div>
+
+<div class="check">
+    <i class="fa-solid fa-circle-check"></i>
+    Understand third-party software permissions
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- GUIDES -->
+
+<section class="guide-section" id="guide">
+<div class="container">
+
+<div class="section-heading">
+    <small>Helpful Resources</small>
+    <h2>Explore Minecraft Guides</h2>
+    <p>
+        Understand important topics before changing
+        or customizing your Minecraft installation.
+    </p>
+</div>
+
+<div class="guide-grid">
+
+<div class="guide-card">
+    <div class="guide-number">01</div>
+    <h3>Game Compatibility</h3>
+    <p>
+        Check the supported Minecraft version and
+        technical requirements before choosing
+        a community-created modification.
+    </p>
+</div>
+
+<div class="guide-card">
+    <div class="guide-number">02</div>
+    <h3>Understanding Mod Loaders</h3>
+    <p>
+        Learn about mod loaders and their role in
+        organizing compatible modifications for
+        supported game editions.
+    </p>
+</div>
+
+<div class="guide-card">
+    <div class="guide-number">03</div>
+    <h3>Protecting Game Worlds</h3>
+    <p>
+        Keep backups of saved worlds and review
+        third-party files before making changes
+        to your game installation.
+    </p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- INSTALLATION -->
+
+<section id="installation">
+<div class="container">
+
+<div class="section-heading">
+    <small>Technical Information</small>
+    <h2>Understanding Installation Requirements</h2>
+    <p>
+        Learn about important technical details
+        associated with Minecraft customization.
+    </p>
+</div>
+
+<div class="install-grid">
+
+<div class="install-card">
+    <i class="fa-solid fa-code-branch"></i>
+    <div>
+        <h3>Game Version</h3>
+        <p>
+            Different modifications support different
+            game versions. Always review compatibility
+            information before making changes.
+        </p>
+    </div>
+</div>
+
+<div class="install-card">
+    <i class="fa-solid fa-gears"></i>
+    <div>
+        <h3>Mod Loader Information</h3>
+        <p>
+            Mod loaders help organize supported
+            modifications. Requirements depend on
+            the selected game edition and version.
+        </p>
+    </div>
+</div>
+
+<div class="install-card">
+    <i class="fa-solid fa-desktop"></i>
+    <div>
+        <h3>Device Compatibility</h3>
+        <p>
+            Hardware and operating system requirements
+            can affect performance. Check the relevant
+            documentation for technical details.
+        </p>
+    </div>
+</div>
+
+<div class="install-card">
+    <i class="fa-solid fa-folder-open"></i>
+    <div>
+        <h3>Saved Game Backups</h3>
+        <p>
+            Keep copies of important game worlds before
+            changing files or adding third-party options.
+        </p>
+    </div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+
+<section class="faq-section" id="faq">
+<div class="container">
+
+<div class="section-heading">
+    <small>Frequently Asked Questions</small>
+    <h2>Common Jenny Mod Questions</h2>
+    <p>
+        Find general answers to common questions
+        about Minecraft and game customization.
+    </p>
+</div>
+
+<div class="faq-list">
+
+<div class="faq-item">
+    <h3>What is Jenny Mod Minecraft?</h3>
+    <p>
+        Jenny Mod is an unofficial fan-made Minecraft
+        modification. It is separate from the official
+        Minecraft game.
+    </p>
+</div>
+
+<div class="faq-item">
+    <h3>Which Minecraft version is associated with Jenny Mod?</h3>
+    <p>
+        The original Java version is commonly associated
+        with Minecraft 1.12.2. Always check the specific
+        project's documentation for compatibility.
+    </p>
+</div>
+
+<div class="faq-item">
+    <h3>Are Java and Bedrock modifications interchangeable?</h3>
+    <p>
+        No. Java and Bedrock have different technical
+        systems. A modification for one edition may not
+        work with the other.
+    </p>
+</div>
+
+<div class="faq-item">
+    <h3>What is a Minecraft mod loader?</h3>
+    <p>
+        A mod loader is software that helps manage and
+        run compatible modifications in supported
+        Minecraft installations.
+    </p>
+</div>
+
+<div class="faq-item">
+    <h3>Why should players back up their worlds?</h3>
+    <p>
+        Backups help preserve saved progress and provide
+        a copy of important worlds before changes are
+        made to game files.
+    </p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- GOOGLE MAP -->
+
+<section class="map-section" id="map">
+<div class="container">
+
+<div class="section-heading">
+
+<div class="map-heading-icon">
+    <i class="fa-solid fa-map-location-dot"></i>
+</div>
+
+<small>Location Overview</small>
+
+<h2>Explore on Google Maps</h2>
+
+<p>
+    View the geographic area using the interactive
+    Google Maps overview below.
+</p>
+
+</div>
+
+<div class="map-box">
+
+<div class="map-responsive">
+
+<iframe
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d46830151.11795828!2d-119.8093025!3d44.24236485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54eab584e432360b%3A0x1c3bb99243deb742!2sUnited%20States!5e0!3m2!1sen!2sru!4v1798269045304!5m2!1sen!2sru"
+title="Google Maps - United States"
+allowfullscreen
+loading="lazy"
+referrerpolicy="strict-origin-when-cross-origin">
+</iframe>
+
+</div>
+
+<div class="map-caption">
+    <i class="fa-solid fa-location-dot"></i>
+    Google Maps - United States
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SAFETY -->
+
+<section id="safety">
+<div class="container">
+
+<div class="safety">
+
+<div>
+    <h2>
+        <i class="fa-solid fa-shield-halved"></i>
+        Keep Your Gaming Experience Safe
+    </h2>
+
+    <p>
+        Always review third-party downloads, check
+        compatibility, understand software permissions,
+        and maintain backups of important game worlds.
+        Using reliable information can help you make
+        informed decisions about customization.
+    </p>
+</div>
+
+<a href="#guide" class="btn btn-primary">
+    Explore Guides
+    <i class="fa-solid fa-arrow-right"></i>
+</a>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="footer-grid">
+
+<div class="footer-about">
+
+<a href="#home" class="logo">
+    <div class="logo-icon">
+        <i class="fa-solid fa-cubes-stacked"></i>
+    </div>
+    <div>
+        Jenny <span>MOD</span><br>
+        Minecraft
+    </div>
+</a>
+
+<p>
+    Explore Jenny Mod Minecraft information,
+    game compatibility, customization ideas,
+    and helpful Minecraft resources.
+</p>
+
+<div class="social-links">
+    <a href="#home" aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+    <a href="#home" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="#home" aria-label="YouTube">
+        <i class="fa-brands fa-youtube"></i>
+    </a>
+</div>
+
+</div>
+
+<div class="footer-column">
+    <h4>Quick Links</h4>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#guide">Guides</a>
+</div>
+
+<div class="footer-column">
+    <h4>Explore</h4>
+    <a href="#features">Customization</a>
+    <a href="#features">World Exploration</a>
+    <a href="#installation">Installation</a>
+    <a href="#faq">Questions</a>
+</div>
+
+<div class="footer-column">
+    <h4>Information</h4>
+    <a href="#map">Google Maps</a>
+    <a href="#safety">Safety Tips</a>
+    <a href="#faq">FAQ</a>
+    <a href="#guide">Helpful Guides</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+    <p>© 2026 Download Jenny Mod. All rights reserved.</p>
+    <p>Independent informational website. Not affiliated with Mojang or Microsoft.</p>
+</div>
+
+</div>
+</footer>
+
+<!-- MOBILE MENU -->
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+
+    navLinks.classList.toggle("active");
+
+    const icon = menuToggle.querySelector("i");
+
+    if (navLinks.classList.contains("active")) {
+        icon.classList.replace("fa-bars", "fa-xmark");
+    } else {
+        icon.classList.replace("fa-xmark", "fa-bars");
+    }
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+
+        menuToggle.querySelector("i").classList.replace(
+            "fa-xmark",
+            "fa-bars"
+        );
+
+    });
+
+});
+</script>
+
+</body>
+</html>
